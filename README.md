@@ -1,16 +1,35 @@
-## Hi there 👋
+class Rahul:
+    def __init__(self):
+        self.name = "Rahul S"
+        self.role = "Generative AI Engineer"
+        self.location = "India"
+        self.degree = "B.Tech, Artificial Intelligence & Data Science"
+        self.college = "Saranathan College of Engineering"
 
-<!--
-**Rahul-2407/Rahul-2407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+        self.stack = {
+            "languages": ["Python", "JavaScript", "HTML", "CSS", "SQL"],
+            "genai": ["LangChain", "LangGraph", "RAG", "GraphRAG",
+                      "Multi-Agent Systems", "Prompt Engineering",
+                      "RAGAS", "LangSmith"],
+            "vector_graph_db": ["ChromaDB", "Qdrant", "Neo4j"],
+            "backend": ["FastAPI", "Streamlit", "Celery", "Redis"],
+            "devops": ["Docker", "Git", "GitHub"]
+        }
 
-Here are some ideas to get you started:
+        self.currently_learning = [
+            "Cloud Deployment (AWS / GCP)",
+            "Advanced Agentic AI Workflows",
+            "LLM Fine-Tuning",
+            "Multimodal AI Systems"
+        ]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+        self.fun_fact = "I once modeled a RAG retrieval pipeline " \
+                         "as a Minecraft storage room to finally get it to click."
+
+    def motto(self):
+        return "Ship it, understand it, then explain it in an interview."
+
+
+if __name__ == "__main__":
+    me = Rahul()
+    print(me.motto())
